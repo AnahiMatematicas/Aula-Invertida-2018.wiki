@@ -1,0 +1,1 @@
+![](https://scontent.fmex9-1.fna.fbcdn.net/v/t1.0-9/31646789_966858780138644_5183018517760074132_n.jpg?_nc_cat=0&_nc_eui2=AeFX0SkiQVIvDQqRaVeZQUtUQXp9ttuiIWIa2xjz8iemeeMFJ5WGtpDRSz4KHYY_-Xo6daoNfbEMMS61l4XKuBaWq5Rxjf8w_FaMdyjOGYOgxA&oh=3c71b277a2ae5a5151e93e40f89a56b7&oe=5C2098B9)Welcome to the Aula-Invertida-2018 wiki!
